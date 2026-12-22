@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web player : Music for everyone </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="icon" type="image/x-icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option">
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Home</a>
+                </div>
+                <div class="nav-option">
+                    <i class="fa-solid fa-search"></i>
+                    <a href="#">Search</a>
+                </div>
+
+            </div>
+            <div class="library">
+                <div class="lib">
+                    <div class="library-option">
+                        <img src="library_icon.png" alt="Spotify Logo" class="logo">
+                        <a href="#">Your Library</a>
+                    </div>
+
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-gear"></i>
+                    </div>
+
+                </div>
+
+                <div class="lib-box">
+                    <div class="box">
+                        <!-- <i class="fa-solid fa-plus"></i> -->
+                        <div class="box1">Create Your First Playlist</div>
+                        <div class="box2">It's easy, just click the + button</div>
+                        <button class="badge"><span>Create Playlist</span></button>
+
+                    </div>
+                    <div class="box">
+                        <!-- <i class="fa-solid fa-plus"></i> -->
+                        <div class="box1">Let's find some podcasts</div>
+                        <div class="box2">We'll keep you updated on the latest episodes</div>
+                        <button class="badge"><span>Explore Podcasts</span></button>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-arrow">
+                    <img src="backward_icon.png" alt="backward icon">
+                    <img src="forward_icon.png" class="hide" alt="forward icon">
+                </div>
+                <div class="sticky-icon">
+                    <button class="badge hide"><span>Explore Premium</span></button>
+                    <button class="badge" id="dark-badge"><span style="color:white; font-size:13px;"><i
+                                class="fa-solid fa-download"></i>Install App </span></button>
+                    <i class="fa-jelly-fill fa-regular fa-user"></i>
+
+                </div>
+            </div>
+            <div class="mc">
+
+                <h2>Recently Played</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="card1img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+                </div>
+    
+                <h2>Trending now near you</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="card2img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card3img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card4img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+                </div>
+                <h2>Featured charts</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="card5img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card6img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card1img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+                </div>
+                <h2>Old 90s songs</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="card6img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card5img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card3img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+                    <div class="card">
+                        <img src="card1img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+                </div>
+                <h2>Desi Hip-Hop</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <img src="card5img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card6img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+    
+                    <div class="card">
+                        <img src="card3img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+                    <div class="card">
+                        <img src="card1img.jpeg" class="card-img" alt="Card 1">
+                        <p class="card-title">Card 1</p>
+                        <p class="card-info">Lorem ipsum, dolor sit amet consectetur </p>
+                    </div>
+                </div>
+                
+                <div class="footer">
+                    <div class="line"></div>
+                </div>
+            </div>
+
+
+        </div>
+    </div>
+
+    <div class="music-player">
+        <div class="mp-left">
+            <img src="album_picture.jpeg" alt="">
+            <div class="mp-song-content" style="padding: 10px;">
+                <h3 style="font-size: 12px;">SONG NAME</h3>
+                <p style="font-size: 10px;">singer name</p>
+            </div>
+            <i class="fa-regular fa-heart"></i>
+            <img src="album_icon2.png" alt="" style="height: 40px; width:30px; margin-top:3px;">
+        </div>
+        <div class="mp-center">
+            <img src="player_icon1.png" alt="">
+            <img src="player_icon2.png" alt="">
+            <img src="player_icon3.png" alt="">
+            <img src="player_icon4.png" alt="">
+            <img src="player_icon5.png" alt="">
+            <div class="timming">
+                <span class="curr-time "> 00:00</span>
+                <input type="range" min="0" max="100" class="progress-bar" step="1">
+                <span class="tot-time ">3:33</span>
+            </div>
+        </div>
+        <div class="mp-right">
+            <img src="controls_icon1.png" alt="" class="ci1">
+            <img src="album_icon2.png" alt="" class="ci2">
+            <img src="controls_icon3.png" alt="" class="ci3">
+            <img src="controls_icon4.png" alt="" class ="ci4">
+            <img src="controls_icon5.png" alt="" class = "ci5">
+            <input type="range" min="0" max="100" class="volume-bar" step="1">
+        </div>
+    </div>
+</body>
+
+</html>
